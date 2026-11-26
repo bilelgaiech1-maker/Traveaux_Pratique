@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Page d'accueil Mozilla</title>
+	<link rel="stylesheet" type="text/css" href='https://fonts.googleapis.com/css?family=Open+Sans:400,700'>
+	<link rel="stylesheet" type="text/css" href="doussier/styles.css">
+</head>
+<body>
+	    <header>
+            <h1>Mozilla</h1>
+            <img src="logo01.png" alt="Logo Firefox">
+        </header>
+        <main>
+            <article>
+                <iframe width="400" height="225" src="https://www.youtube-nocookie.com/embed/ojcNcvb1olg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+                <h2>Faire vibrer le Web gratuit</h2>
+                
+                <p>Mozilla est une communauté mondiale de technologues, de penseurs et de constructeurs, travaillant ensemble pour maintenir Internet vivant et accessible, afin que les gens du monde entier puissent être des contributeurs et des créateurs informés du Web. Nous croyons que cet acte de collaboration humaine à travers une plateforme ouverte est essentiel à la croissance individuelle et à notre avenir collectif.</p>
+                
+                <p>Cliquez sur les images ci-dessous pour trouver plus d'informations sur les trucs sympas de Mozilla.</p>
+            </article>
+
+            <!-- 4. الصور المتجاوبة (Responsive Images) للروابط -->
+            <div class="plus-info">
+                <!-- 1. رابط فايرفوكس -->
+                <a href="https://www.mozilla.org/en-US/firefox/new/">
+                    <img srcset="firefox_logo-only_RGB_120w.png 120w,
+                                 firefox_logo-only_RGB_400w.png 400w"
+                         sizes="(max-width: 480px) 120px,
+                                400px"
+                         src="doussier/firefox-addons400.png"
+                         alt="Logo Firefox">
+                </a>
+
+                <!-- 2. رابط الديناصور -->
+                <a href="https://www.mozilla.org/">
+                    <img srcset="mozilla-dinosaur-head_120w.png 120w,
+                                 mozilla-dinosaur-head_400w.png 400w"
+                         sizes="(max-width: 480px) 120px,
+                                400px"
+                         src="doussier/mozilla-dinosaur120.png"
+                         alt="Tête de dinosaure Mozilla">
+                </a>
+
+                <!-- 3. رابط الإضافات (Add-ons) -->
+                <a href="https://addons.mozilla.org/">
+                    <img srcset="firefox-addons_120w.jpg 120w,
+                                 firefox-addons_400w.jpg 400w"
+                         sizes="(max-width: 480px) 120px,
+                                400px"
+                         src="doussier/firefox-addons400.png"
+                         alt="Extensions Firefox">
+                </a>
+
+                <!-- 4. رابط MDN (Vectoriel SVG لا يحتاج srcset و sizes) -->
+                <a href="https://developer.mozilla.org/en-US/">
+                    <img src="doussier/mdn.svg" alt="Logo MDN">
+                </a>
+
+                <div class="clearfix"></div>
+            </div>
+
+            <!-- 5. الباندا الأحمر المتجاوب (Art Direction بواسطة picture) -->
+            <div class="panda-rouge">
+                <picture>
+                    <source media="(max-width: 600px)" srcset="red-panda600.jpg">
+                    <img src="doussier/red-panda-landscape.jpg" alt="Un panda rouge dans un arbre">
+                </picture>
+            </div>
+        </main>
+    </body>
+</html>

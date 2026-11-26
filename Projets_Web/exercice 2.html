@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Exercice 2</title>
+    </head>
+    <body>
+    <form action="inscription_action.php" method="POST">
+        <fieldset>
+            <h2>Vos coordonnées</h2>
+            
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="votre nom" required><br>
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" placeholder="votre prénom" required><br>
+
+            <label for="dateNais">Date de naissance :</label>
+            <input type="date" id="dateNais" name="dateNais" required><br>
+
+            <label for="email">Mail :</label>
+            <input type="email" id="email" name="email" placeholder="votre mail" required><br>
+
+            <label for="site">Votre site :</label>
+            <input type="url" id="site" name="site"><br>
+
+            <label for="code">Code :</label>
+            <input type="text" id="code" name="code"><br>
+
+            <label>Genre :</label>
+            <input type="radio" id="homme" name="genre" value="Homme">
+            <label for="homme">Homme</label>
+            <input type="radio" id="femme" name="genre" value="Femme">
+            <label for="femme">Femme</label><br>
+
+            <label for="pays">Pays :</label>
+            <select id="pays" name="pays">
+                <option value="Tunisie" selected>Tunisie</option>
+                <option value="Maroc">Maroc</option>
+                <option value="Algerie">Algérie</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <h2>Vos goûts</h2>
+            <input type="checkbox" id="tarte1" name="gouts[]">
+            <label for="tarte1">Tarte aux fraises à la crème d'amandes</label><br>
+            
+            <input type="checkbox" id="tarte2" name="gouts[]">
+            <label for="tarte2">Tarte aux prunes</label><br>
+            
+            <input type="checkbox" id="tarte3" name="gouts[]">
+            <label for="tarte3">Tarte rustique aux mirabelles de Lorraine, noisettes et miel</label><br>
+
+            <textarea name="description" rows="5" cols="30">Décrivez vos goûts en détail</textarea>
+        </fieldset>
+
+        <fieldset>
+            <h2>Envoyez nous votre photo</h2>
+            <input type="file" name="photo">
+        </fieldset>
+
+        <input type="reset" value="Effacer">
+        <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>

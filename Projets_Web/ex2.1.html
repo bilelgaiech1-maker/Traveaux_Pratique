@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html >
+<head>
+<meta charset="UTF-8">
+<title>Formulaire d'inscription</title>
+</head>
+<body>
+<form action="inscription _action.php " method="post">
+<fieldset>
+<legend><b>Vos coordonnées</b></legend>
+<label for="nom">Nom :</label>
+<input type="text" name="nom"
+placeholder="votre nom" >
+<br>
+<label for="prenom">Prénom :</label>
+<input type="text" name="prenom" placeholder="votre prénom">
+<br>
+<label for="date">Date de naissance :</label>
+<input type="date" name="date">
+<br>
+<label for="mail">Mail :</label>
+<input type="email" name="mail" placeholder="votre mail">
+<br>
+<label for="ville">Votre site :</label>
+<input type="text" name="ville">
+<br>
+
+<label for="code">Code :</label>
+<input type="text" name="code" >
+<br>
+Genre :
+<br>
+<input type="radio" name="genre"
+value="Homme">
+<label for="homme">Homme</label>
+<br>
+<input type="radio" name="genre"
+value="Femme">
+<label for="femme">Femme</label>
+<br>
+<label for="pays">Pays :</label>
+<select id="pays" name="pays">
+<option value="">Votre pays</option>
+<option value="Tunisie">Tunisie</option>
+<option value="France">France</option>
+<option value="Maroc">Maroc</option>
+<option value="Algérie">Algérie</option>
+</select>
+</fieldset>
+<fieldset>
+<legend><b>Vos goûts</b></legend>
+<input type="checkbox value="fraise">
+<label for="gout1">
+Tarte aux fraises à la crème d'amandes
+</label>
+<br>
+<input type="checkbox" value="prunes">
+<label for="gout2">Tarte aux prunes</label>
+<br>
+<input type="checkbox" value="mirabelles">
+<label for="gout3">
+Tarte rustique aux mirabelles de Lorraine,
+noisettes et miel
+</label>
+<br>
+<label for="description">
+Décrivez vos goûts en détail
+</label>
+<br>
+
+<textarea id="description" name="description"
+rows="4" cols="35"></textarea>
+
+</fieldset>
+<fieldset>
+<legend><b>Envoyez-nous votre photo</b></legend>
+<input type="file" name="photo">
+<br>
+<input type="reset" value="Effacer">
+<input type="submit" value="Envoyer">
+</fieldset>
+</form>
+</body>
+</html>

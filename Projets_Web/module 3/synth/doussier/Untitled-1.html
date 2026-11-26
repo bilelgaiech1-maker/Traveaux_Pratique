@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page d'accueil Mozilla</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mozilla</h1>
+    <img src="logo01.png" alt="Logo Firefox">
+  </header>
+
+  <main>
+    <article>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/ojcNcvb1olg?si=2vjy7ZxMRYhqxtNN"
+        title="Vidéo YouTube sur Mozilla"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+
+      <h2>Faire vibrer le Web gratuit</h2>
+
+      <p>
+        Mozilla est une communauté mondiale de technologues, de penseurs et de constructeurs,
+        travaillant ensemble pour maintenir Internet vivant et accessible, afin que les gens
+        du monde entier puissent être des contributeurs et des créateurs informés du Web.
+        Nous croyons que cet acte de collaboration humaine à travers une plateforme ouverte
+        est essentiel à la croissance individuelle et à notre avenir collectif.
+      </p>
+
+      <p>
+        Cliquez sur les images ci-dessous pour trouver plus d'informations sur les trucs
+        sympas de Mozilla.
+        <a href="https://www.flickr.com/photos/mathiasappel/21675551065/">Photo de panda rouge</a>
+        par Mathias Appel.
+      </p>
+    </article>
+
+    <div class="plus-info">
+      <a href="https://www.mozilla.org/fr/firefox/new/">
+        <img
+          srcset="firefox_logo-only_RGB_120w.png 120w,
+                  firefox_logo-only_RGB_400w.png 400w"
+          sizes="(max-width: 480px) 120px, 400px"
+          src="firefox_logo-only_RGB_400w.png"
+          alt="Logo Firefox"
+          loading="lazy">
+      </a>
+
+      <a href="https://www.mozilla.org/">
+        <img
+          srcset="mozilla-dinosaur-head_120w.png 120w,
+                  mozilla-dinosaur-head_400w.png 400w"
+          sizes="(max-width: 480px) 120px, 400px"
+          src="mozilla-dinosaur-head_400w.png"
+          alt="Tête de dinosaure Mozilla"
+          loading="lazy">
+      </a>
+
+      <a href="https://addons.mozilla.org/">
+        <img
+          srcset="firefox-addons_120w.jpg 120w,
+                  firefox-addons_400w.jpg 400w"
+          sizes="(max-width: 480px) 120px, 400px"
+          src="firefox-addons_400w.jpg"
+          alt="Extensions Firefox"
+          loading="lazy">
+      </a>
+
+      <a href="https://developer.mozilla.org/fr/">
+        <img src="mdn.svg" alt="Logo MDN" loading="lazy">
+      </a>
+
+      <div class="clearfix"></div>
+    </div>
+
+    <div class="panda-rouge">
+      <picture>
+        <source media="(max-width: 600px)" srcset="red-panda600.jpg">
+        <img src="red-panda-landscape.jpg" alt="Un panda rouge dans un arbre" loading="lazy">
+      </picture>
+    </div>
+  </main>
+</body>
+</html>
