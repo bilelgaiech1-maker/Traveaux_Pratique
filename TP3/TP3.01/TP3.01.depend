@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1790945664 source:c:\users\etudiant\desktop\bilel\tp3\tp3.01\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+

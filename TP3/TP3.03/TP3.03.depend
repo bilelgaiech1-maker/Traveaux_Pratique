@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1790952143 source:c:\users\etudiant\desktop\bilel\tp3\tp3.03\main.c
+	<stdio.h>
+	<stdlib.h>
+
